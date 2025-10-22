@@ -15,7 +15,7 @@ import java.util.Date;
 public class MainServlet extends HttpServlet {
 
     private static final String DEFAULT_PATH = System.getProperty("user.home");
-    private static final String BASE_DIR = "D:\\filemanager";
+    private static final String BASE_DIR = "C:\\filemanager";
 
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
